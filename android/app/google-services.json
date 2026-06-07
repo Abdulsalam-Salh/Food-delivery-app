@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610472497057",
+    "project_id": "food-delivery-app-6f54d",
+    "storage_bucket": "food-delivery-app-6f54d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610472497057:android:9b1de259481a76c01805e0",
+        "android_client_info": {
+          "package_name": "com.example.food_delivery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC27gFPEFUfxoy3bn9PhrcYONamKjqY9mo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
