@@ -136,7 +136,9 @@ class FoodsListPage extends StatelessWidget {
                       const SizedBox(width: 4),
                       
                       Text(rate, style: const TextStyle(fontSize: 12)),
+
                       const Spacer(),
+                      
                       Text(
                         price,
                         style: const TextStyle(

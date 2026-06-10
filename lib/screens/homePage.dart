@@ -118,8 +118,6 @@ class _HomePageState extends State<HomePage> {
                                 Navigator.push(
                                   context,
                                   MaterialPageRoute(
-                                    // إذا أردت عرض كل الأطعمة، اترك categoryName فارغاً
-                                    // وإذا أردت عرض أطعمة الفئة المحددة حالياً مرر: categoryName: selectedCategory
                                     builder: (context) => const FoodsListPage(),
                                   ),
                                 );
@@ -370,7 +368,7 @@ class _HomePageState extends State<HomePage> {
               borderRadius: const BorderRadius.vertical(
                 top: Radius.circular(20),
               ),
-              // تعديل بسيط لدعم الصور من الروابط (Firebase Storage) والصور المحلية
+
               child: Image.asset(
                 image,
                 height: 125,

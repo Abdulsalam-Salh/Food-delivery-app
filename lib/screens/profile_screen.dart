@@ -40,7 +40,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
   @override
   Widget build(BuildContext context) {
     final user = FirebaseAuth.instance.currentUser;
-    final name = user?.displayName ?? "person hellow";
+    final name = user?.displayName ?? "person hello";
 
     final boxDec = BoxDecoration(
       color: Colors.white.withValues(alpha: 0.12),
@@ -83,7 +83,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           radius: 42,
                           backgroundColor: const Color(0xFFE06E28),
                           child: Text(
-                            name.isNotEmpty ? name[0].toUpperCase() : "S",
+                            name.isNotEmpty ? name[0].toUpperCase() : "?",
                             style: const TextStyle(
                               color: Colors.white,
                               fontSize: 30,
